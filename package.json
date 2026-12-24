@@ -1,0 +1,1 @@
+{"description":"منصة وسيط مصر أونلاين — خادم Node + SQLite بلا اعتماديات خارجية","engines":{"node":">=22.5"},"main":"server.js","name":"waseet-egypt-online","private":true,"scripts":{"start":"node server.js","test":"node test/e2e.js"},"version":"1.0.0"}
