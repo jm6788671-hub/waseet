@@ -325,10 +325,58 @@ footer .foot-logo-img{display:none}
 }
 @media(max-width:380px){.wm-hero{padding:17px 12px}.wm-copy{max-width:70%}.wm-store{font-size:60px}.wm-float-b{left:-3%}}
 
+/* Waseet Masr premium green / white / gold refresh */
+:root{--wm-purple:#0B5C3F;--wm-yellow:#C9A24B;--wm-bg:#f7faf8;--wm-text:#17352a;--wm-border:#e4e9e5;--wm-muted:#64746b}
+body{background:linear-gradient(180deg,#f1f7f3 0,#fff 420px);color:#17352a}
+.wm-topbar{background:#0B5C3F;color:#fff;font-size:12px;letter-spacing:.1px}
+.wm-topbar span{color:#e8c978}
+header{background:rgba(255,255,255,.97);border-bottom:1px solid #e7eee9;box-shadow:0 5px 20px rgba(14,65,43,.07)}
+.wm-logo-text{color:#0B5C3F!important;text-shadow:none}
+.wm-logo-text b{color:#C9A24B!important}
+.wm-header-search{border:1.5px solid #dce8df;border-radius:14px;box-shadow:0 3px 12px rgba(11,92,63,.05)}
+.wm-header-search:focus-within{border-color:#0B5C3F;box-shadow:0 0 0 3px rgba(11,92,63,.09)}
+.wm-header-search button{background:linear-gradient(135deg,#0B5C3F,#147a55);color:#fff}
+#mainNav button{border-radius:11px;color:#315443}
+#mainNav button:hover,#mainNav button.on{background:#eaf4ed;color:#0B5C3F}
+.wm-categories{border-bottom:1px solid #e9eee9;box-shadow:0 3px 10px rgba(0,0,0,.025)}
+.wm-categories button:hover,.wm-categories button.on{background:#eaf4ed;color:#0B5C3F}
+.wm-hero{background:linear-gradient(115deg,#06452f 0%,#0B5C3F 58%,#16845a 100%);box-shadow:0 16px 34px rgba(11,92,63,.18);border-radius:24px}
+.wm-hero:after{content:'🛍️';display:block;position:absolute;inset-inline-end:4%;top:12%;font-size:clamp(90px,14vw,160px);opacity:.13;transform:rotate(-12deg);pointer-events:none}
+.wm-hero h1{color:#fff}.wm-hero p{color:#e8f3ec}
+.wm-hero .wm-price{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.25);color:#fff}
+.wm-hero .btn-main,.pcard .add-btn{background:linear-gradient(135deg,#d7b45e,#f0d78e);color:#17352a;border:0}
+.wm-hero .btn-main{border-radius:12px;font-weight:900}
+.wm-float{color:#0B5C3F;border:1px solid #edf1ed}
+.wm-role{border-color:#e4ece6;background:#fff;box-shadow:0 6px 18px rgba(11,92,63,.055)}
+.wm-role h3{color:#0B5C3F}.wm-role-link{background:#eaf4ed;color:#0B5C3F}
+section{padding:22px 0 10px}
+h2,.sec-head h2{color:#17352a}
+.sec-head h2:after{background:#C9A24B}
+.view-all{color:#0B5C3F}
+.pcard{border:1px solid #e7ece8;border-radius:17px;box-shadow:0 4px 15px rgba(16,58,38,.055);overflow:hidden}
+.pcard:hover{box-shadow:0 13px 28px rgba(16,58,38,.12)}
+.pcard .p-img{background:#f7faf8}
+.pcard .p-price,.price,.stat b,.kpi b{color:#0B5C3F}
+.pcard .p-stars{color:#C9A24B}
+.pcard .add-btn{border-radius:11px}
+.badge{background:#eef6f0;color:#0B5C3F}
+.btn-pink,.btn-main{background:#0B5C3F;color:#fff}
+.btn-pink{box-shadow:0 5px 14px rgba(11,92,63,.18)}
+.btn-gold{background:linear-gradient(135deg,#C9A24B,#e8cc7d);color:#17352a}
+.card,.wm-trust{border-color:#e5ece7;box-shadow:0 5px 18px rgba(11,92,63,.045);border-radius:17px}
+#bottomNav{border-top:1px solid #e5ece7}
+#bottomNav button.on{color:#0B5C3F}
+#toast{background:#06452f}
+footer{background:#06452f;color:#e8f3ec;border-top:4px solid #C9A24B}
+footer b,footer .foot-logo span{color:#e8cc7d}
+#complaintWa{background:#16845a!important;box-shadow:0 6px 18px rgba(11,92,63,.25)}
+input:focus,select:focus,textarea:focus{outline:2px solid #b8d9c4;border-color:#0B5C3F}
+@media(max-width:700px){.wm-hero{border-radius:19px}.wm-hero:after{font-size:85px;inset-inline-end:-2%;top:24%}.wm-header-search button{flex-basis:70px}}
+
 </style>
 </head>
 <body>
-<div class="wm-topbar">شحن سريع <span>•</span> الدفع عند الاستلام <span>•</span> ارجع مجاناً</div>
+<div class="wm-topbar">وسيط مصر <span>•</span> متاجر مصرية موثوقة <span>•</span> تسوق بأمان وسهولة</div>
 <header><div class="wrap hbar">
   <div class="logo" onclick="go('home')" title="الصفحة الرئيسية"><span class="wm-logo-text">وسيط <b>مصر</b></span></div>
   <form class="wm-header-search" onsubmit="event.preventDefault();filters.q=document.getElementById('wmHeaderSearch').value;go('products')">
