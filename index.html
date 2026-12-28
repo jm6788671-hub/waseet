@@ -6,7 +6,7 @@
 <title>وسيط مصر — متاجر ومنتجات من كل المحافظات</title>
 <meta name="description" content="منصة وسيط مصر: متاجر مصرية، منتجات، سلة وطلبات، دفع عند الاستلام أو فودافون كاش أو إنستاباي أو واتساب.">
 <style>
-:root{--pink:#0B3D2E;--pink2:#0E5A43;--dark:#082D22;--bg:#F8F6F0;--card:#fff;--ink:#1A1A1A;--muted:#6F756F;--line:#E8DFC5;--ok:#0a7d4f;--warn:#a66b00;--gold:#C9A227;--gold2:#E8C84A;--radius:18px}
+:root{--pink:#e91e63;--pink2:#ff5c93;--dark:#7a1038;--bg:#fff5f8;--card:#fff;--ink:#33101f;--muted:#8a5a6d;--line:#ffd3e2;--ok:#0a7d4f;--warn:#b45309;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#ffe3ee,#fff5f8 320px);color:var(--ink)}
 a{color:var(--pink);text-decoration:none}button,input,select,textarea{font:inherit}
@@ -177,11 +177,6 @@ section{padding:18px 0 4px}h2{font-size:20px;color:#14261d}
 .svc-item{background:none;border:0;cursor:pointer;text-align:center;padding:6px 2px;color:#14261d}
 .svc-item .svc-ic{width:64px;height:64px;margin:0 auto 8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px}
 .svc-item b{display:block;font-size:14.5px}.svc-item span{color:#84958a;font-size:12px}
-.learn-card{display:flex;gap:14px;background:#fff;border:1px solid #e7f0ea;border-radius:18px;padding:14px;align-items:center;box-shadow:0 3px 14px rgba(11,92,63,.05);margin-bottom:12px}
-.learn-card .l-thumb{width:104px;height:74px;border-radius:14px;background:linear-gradient(140deg,#0B5C3F,#147a55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;flex-shrink:0;position:relative}
-.learn-card .l-thumb .play{position:absolute;bottom:6px;inset-inline-end:6px;width:24px;height:24px;border-radius:50%;background:#C9A24B;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
-.learn-card h3{margin:0 0 4px;font-size:16px}.learn-card p{margin:0;color:#84958a;font-size:13px;line-height:1.7}
-.learn-card .l-price{color:#0B5C3F;font-weight:900}
 .cat-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}
 .cat-chips::-webkit-scrollbar{display:none}
 .cat-chips .chip{flex-shrink:0;border:1.5px solid #dcebe1;background:#fff;color:#22392d}
@@ -213,53 +208,6 @@ footer{margin-bottom:0}
 #mainNav button{font-size:20px!important}
 #bottomNav button{min-height:58px}
 @media(max-width:640px){.wm-role-grid{grid-template-columns:1fr}.wm-hero{border-radius:20px;margin:14px 0 20px}.wm-hero:after{inset-inline-end:-5%;top:24%}}
-
-
-/* Waseet Masr premium green / white / gold theme */
-body{background:linear-gradient(180deg,#f3f5ef 0,#f8f6f0 360px);color:var(--ink)}
-a{color:var(--pink)}
-header{background:rgba(255,255,255,.97);border-bottom:2px solid var(--gold);box-shadow:0 5px 22px rgba(11,61,46,.07)}
-.logo{color:var(--dark)}
-.logo span{color:var(--gold)}
-nav button,.btn{border-color:#e5ddc5;color:var(--dark);transition:all .2s ease}
-nav button:hover,.btn:hover{border-color:var(--gold);color:var(--dark);background:#fbf8ee}
-nav button.on,.tabs button.on{background:var(--pink);border-color:var(--pink);color:#fff}
-.btn-pink{background:linear-gradient(135deg,#C9A227,#E8C84A);color:#17251d;border:0;box-shadow:0 6px 18px rgba(201,162,39,.25)}
-.btn-pink:hover{color:#17251d;filter:brightness(1.04)}
-.btn-green{background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff}
-.hero{padding:38px 0 14px}
-.hero h1{color:var(--dark)}
-.hero h1 span{color:var(--gold)}
-.hero p{color:#66736b}
-.searchbar{border-color:#d9c98e;box-shadow:0 10px 30px rgba(11,61,46,.09)}
-.searchbar input,.searchbar select{background:#fbfaf5}
-input,select,textarea{border-color:#e5ddc5;color:var(--ink)}
-input:focus,select:focus,textarea:focus{outline:2px solid rgba(201,162,39,.28);border-color:var(--gold)}
-.stat,.card,.kpi{border-color:#eee7d6;box-shadow:0 5px 18px rgba(11,61,46,.055)}
-.stat b,.price,.kpi b{color:var(--pink)}
-h2,.tabs button{color:var(--dark)}
-.emoji{background:#edf4ef}
-.badge{background:#edf3ee;color:var(--dark)}
-.badge.ok{background:#dff5ea;color:var(--ok)}
-th,td{border-bottom-color:#eee7d6}
-th{background:#f1f5f0;color:var(--dark)}
-.tabs button{border-color:#e5ddc5}
-.qty button{border-color:#e5ddc5;color:var(--pink)}
-.payopt{border-color:#e5ddc5}
-#toast{background:var(--dark)}
-footer{border-top:2px solid var(--gold);background:#fff}
-.note.pink{background:#f1f5f0;border-color:#dce8df}
-.card,.stat,.kpi,.empty,.cartline,.payopt{transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease}
-.card:hover{border-color:#d8c47c;box-shadow:0 10px 25px rgba(11,61,46,.09);transform:translateY(-2px)}
-@media(max-width:640px){
-  header{position:sticky}
-  .hbar{gap:10px}
-  nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
-  nav button{white-space:nowrap}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:11px}
-  .card{padding:13px}
-  .hero{padding-top:28px}
-}
 
 </style>
 </head>
@@ -343,8 +291,8 @@ function storeById(id){ return state.stores.filter(function(s){return s.id===id;
 function productById(id){ return state.products.filter(function(p){return p.id===id;})[0] || null; }
 function userById(id){ return state.users.filter(function(u){return u.id===id;})[0] || null; }
 function cartCount(){ return state.cart.reduce(function(a,c){return a+c.qty;},0); }
-function orderCommission(o){ return o.status==="ملغي" ? 0 : COMMISSION_PER_ORDER; }
-function orderMarketerEarning(o){ return (o.status==="ملغي" || !o.marketerId) ? 0 : Math.round(COMMISSION_PER_ORDER*MARKETER_RATE*100)/100; }
+function orderCommission(o){ return o.status!=="تم التوصيل" ? 0 : COMMISSION_PER_ORDER; }
+function orderMarketerEarning(o){ return (o.status!=="تم التوصيل" || !o.marketerId) ? 0 : Math.round(COMMISSION_PER_ORDER*MARKETER_RATE*100)/100; }
 function deliveryCommission(){ var v=state.settings&&state.settings.deliveryCommission; return v==null?DELIVERY_COMMISSION:Number(v)||0; }
 function reqByOrder(oid){ return state.deliveryRequests.filter(function(r){return r.orderId===oid && r.status!=="ملغي";})[0]||null; }
 function offersFor(rid){ return state.deliveryOffers.filter(function(o){return o.requestId===rid;}); }
@@ -367,8 +315,8 @@ function sharePlatform(kind){
 var view = "home", currentStoreId = null, authTab = "login";
 var filters = {q:"", gov:"", cat:"", sort:"new"};
 try{
-  var refParam = new URLSearchParams(location.search).get("ref");
-  if(refParam) sessionStorage.setItem("waseet_ref", refParam.trim().toUpperCase());
+  var partnerParam = new URLSearchParams(location.search).get("partner");
+  if(partnerParam) sessionStorage.setItem("waseet_partner", partnerParam.trim().toUpperCase());
 }catch(e){}
 
 function go(v, storeId){ view=v; if(storeId!==undefined) currentStoreId=storeId; render(); window.scrollTo({top:0,behavior:"smooth"}); }
@@ -700,7 +648,6 @@ function viewCart(){
   if(!state.cart.length) return '<section><h2>🛒 السلة</h2><div class="empty"><b>سلتك فاضية</b><br>تصفح المنتجات وأضف اللي يعجبك.<br><br><button class="btn btn-pink" onclick="go(\'products\')">تصفح المنتجات</button></div></section>';
   var u=me(), groups=cartGroups();
   var grand=groups.reduce(function(a,g){return a+g.total;},0);
-  var savedRef=""; try{ savedRef=sessionStorage.getItem("waseet_ref")||""; }catch(e){}
   var lines=state.cart.map(function(c){
     var p=productById(c.productId); if(!p) return "";
     var s=storeById(p.storeId);
@@ -723,7 +670,6 @@ function viewCart(){
     + '<div><label>الاسم بالكامل *</label><input id="coName" required value="'+esc(u?u.name:"")+'" placeholder="اسمك"></div>'
     + '<div><label>رقم الموبايل / واتساب *</label><input id="coPhone" required dir="ltr" style="text-align:right" value="'+esc(u?u.phone:"")+'" placeholder="01xxxxxxxxx"></div>'
     + '<div><label>المحافظة *</label><select id="coGov">'+govOptions(u?u.gov:"القاهرة")+'</select></div>'
-    + '<div><label>كود إحالة مسوّق <small>(اختياري — بيدّي المسوّق ٢٠٪ من عمولة المنصة)</small></label><input id="coRef" value="'+esc(savedRef)+'" placeholder="مثال: MARK20" style="text-transform:uppercase"></div>'
     + '<div><label>المركز / المدينة *</label><input id="coCity" required placeholder="مثال: مدينة نصر" value="'+esc(u&&u.city?u.city:"")+'"></div>'
     + '<div><label>المنطقة *</label><input id="coArea" required placeholder="مثال: مدينة نصر / الحي الثامن" value="'+esc(u&&u.area?u.area:"")+'"></div>'
     + '<div class="full"><label>العنوان بالتفصيل *</label><input id="coAddress" required placeholder="الشارع، رقم العمارة، علامة مميزة…"></div>'
@@ -751,16 +697,10 @@ function checkout(ev){
   var area=document.getElementById("coArea").value.trim();
   var wantCourier=document.getElementById("coCourier").checked;
   var notes=document.getElementById("coNotes").value.trim();
-  var ref=document.getElementById("coRef").value.trim().toUpperCase();
   var txn=document.getElementById("coTxn").value.trim();
   var pay=(document.querySelector('input[name="pay"]:checked')||{}).value||"cod";
   if(!name||!phone||!address||!city||!area){ toast("كمّل الاسم والموبايل والمدينة والمنطقة والعنوان"); return false; }
   if((pay==="vodafone"||pay==="instapay") && !txn){ if(!confirm("ما كتبتش رقم عملية التحويل. المتجر هيحتاجه للتأكيد. تكمل من غيره؟")) return false; }
-  var marketer=null;
-  if(ref){
-    marketer=state.users.filter(function(x){return x.role==="marketer" && (x.refCode||"").toUpperCase()===ref && x.active;})[0]||null;
-    if(!marketer){ toast("كود الإحالة «"+ref+"» غير صحيح — شيله أو صحّحه"); return false; }
-  }
   window._couponCode=((document.getElementById('coCoupon')||{}).value||'').trim().toUpperCase(); var u=me(), groups=cartGroups(), created=[];
   groups.forEach(function(g){
     var order={
@@ -771,8 +711,9 @@ function checkout(ev){
       subtotal:g.subtotal, discount:couponDiscount(g), coupon:window._couponCode||'', delivery:wantCourier?0:g.delivery, total:Math.max(0,(wantCourier?g.subtotal:g.total)-couponDiscount(g)),
       deliveryMode:wantCourier?"courier":"store", courierId:null, deliveryPrice:0, deliveryStatus:wantCourier?"بانتظار عروض المناديب":"",
       payment:pay, txn:txn, status:"تم الاستلام",
-      refCode:marketer?ref:"", marketerId:marketer?marketer.id:null,
-      commission:COMMISSION_PER_ORDER, marketerEarning:marketer?Math.round(COMMISSION_PER_ORDER*MARKETER_RATE*100)/100:0,
+      refCode:(g.store&&g.store.partnerId?(userById(g.store.partnerId)||{}).refCode||"":""),
+      marketerId:g.store?(g.store.partnerId||null):null,
+      commission:COMMISSION_PER_ORDER, marketerEarning:0,
       createdAt:Date.now(), stockRestored:false
     };
     g.items.forEach(function(it){ it.product.stock=Math.max(0,it.product.stock-it.qty); });
@@ -871,7 +812,6 @@ function viewAuth(){
     + '<div><label>نوع الحساب *</label><select id="rgRole" onchange="document.getElementById(\'rgStoreBox\').style.display=this.value===\'trader\'?\'contents\':\'none\';document.getElementById(\'rgCourierBox\').style.display=this.value===\'courier\'?\'contents\':\'none\'">'
     + '<option value="customer">زبون — أشتري من المتاجر</option>'
     + '<option value="trader">تاجر — عندي متجر ومنتجات</option>'
-    + '<option value="marketer">مسوّق — أكسب من الإحالات</option>'
     + '<option value="courier">🛵 مندوب توصيل — أعرض سعر التوصيل بنفسي</option></select></div>' 
     + '<div><label>الإيميل *</label><input id="rgEmail" type="email" required dir="ltr" style="text-align:right" placeholder="name@example.com"></div>'
     + '<div><label>كلمة المرور * <small>(٦ أحرف على الأقل)</small></label><input id="rgPass" type="password" required minlength="6" placeholder="••••••••"></div>'
@@ -893,13 +833,13 @@ function viewAuth(){
     + imgField("rgVehicleImg","صورة وسيلة التوصيل / المركبة","",false)
     + '<div class="note pink" style="margin:0">طلبات التوصيل توصلك من نفس محافظتك ومنطقتك بس، وانت تعرض سعرك ووقتك والزبونة تختار. عمولة المنصة ٥ جنيه من سعر التوصيل والباقي ليك. رقم الموبايل مطلوب للمندوب.</div>'
     + '</span></div><br><button class="btn btn-pink" style="width:100%;padding:13px" type="submit">إنشاء الحساب ✅</button>' 
-    + '<p class="sub" style="margin-top:10px">المسوّق بياخد كود إحالة تلقائيًا، ويكسب ٢٠٪ من عمولة المنصة (٣ جنيه) عن كل أوردر ييجي بكوده = ٠٫٦٠ جنيه/أوردر.</p></form>';
+    + '</form>';
   return '<section style="max-width:680px;margin:auto"><h2 style="text-align:center">حسابك في وسيط مصر</h2>'
     + '<p class="sub" style="text-align:center">تاجر، زبون، مسوّق، أو مندوب توصيل — بالإيميل وكلمة المرور.</p>'
     + '<div class="tabs" style="justify-content:center">'
     + '<button class="'+(authTab==="login"?"on":"")+'" onclick="authTab=\'login\';render()">تسجيل دخول</button>'
     + '<button class="'+(authTab==="register"?"on":"")+'" onclick="authTab=\'register\';render()">حساب جديد</button></div>'
-    + (authTab==="login"?loginForm:registerForm)+'</section>';
+    + (authTab==="login"?loginForm:registerForm)+'<p class="sub" style="text-align:center;margin-top:14px">عايز تشارك في نمو المنصة؟ <a href="#" onclick="event.preventDefault();go(\'partner\')">انضم كشريك تسويق</a></p></section>';
 }
 function doLogin(ev){
   ev.preventDefault();
@@ -937,7 +877,10 @@ function doRegister(ev){
   if(role==="trader"){
     var storeName=document.getElementById("rgStoreName").value.trim();
     if(!storeName){ state.users.pop(); toast("اكتب اسم المتجر"); return false; }
-    state.stores.unshift({id:uid("st"), ownerId:u.id, name:storeName, gov:u.gov,
+    var partnerCode=""; try{partnerCode=sessionStorage.getItem("waseet_partner")||"";}catch(e){}
+    var partner=state.users.filter(function(x){return x.role==="marketer"&&x.active&&(x.refCode||"").toUpperCase()===partnerCode;})[0]||null;
+    if(partnerCode&&!partner){state.users.pop();toast("رابط شريك التسويق غير صالح أو غير نشط");return false;}
+    state.stores.unshift({id:uid("st"), ownerId:u.id, partnerId:partner?partner.id:null, name:storeName, gov:u.gov,
       category:document.getElementById("rgStoreCat").value,
       desc:document.getElementById("rgStoreDesc").value.trim(),
       whatsapp:u.phone, vodafone:document.getElementById("rgStoreVodafone").value.trim(),
@@ -945,6 +888,7 @@ function doRegister(ev){
       open:true, featured:false, emoji:"🏪", img:imgVal("rgStoreImg")});
   }
   state.session=u.id; save();
+  if(role==="trader"){try{sessionStorage.removeItem("waseet_partner");}catch(e){}}
   toast(role==="marketer" ? "حسابك جاهز! كود إحالتك: "+u.refCode : role==="courier" ? "أهلًا بيك يا مندوبنا 🛵 طلبات منطقتك هتظهر في لوحتك" : "أهلًا بيك في وسيط مصر يا "+name+" 🎉");
   go("dash");
   return false;
@@ -976,7 +920,7 @@ function dashTrader(u){
   var orders=state.orders.filter(function(o){return storeIds.indexOf(o.storeId)!==-1;});
   var live=orders.filter(function(o){return o.status!=="ملغي";});
   var sales=live.reduce(function(a,o){return a+o.total;},0);
-  var commission=live.length*COMMISSION_PER_ORDER;
+  var commission=live.filter(function(o){return o.status==="تم التوصيل";}).length*COMMISSION_PER_ORDER;
   var html='<section><h2>🏪 لوحة التاجر — '+esc(u.name)+'</h2>'+profileBox(u)
     + '<p class="sub">عمولة المنصة ٣ جنيه على كل أوردر غير ملغي، وتُسوّى مع إدارة المنصة دوريًا.</p>'
     + '<div class="kpis">'+kpi(myStores.length.toLocaleString("ar-EG"),"متاجري")
@@ -1095,27 +1039,30 @@ function deleteProduct(pid){
   save(); render(); toast("اتحذف المنتج");
 }
 function dashMarketer(u){
-  var orders=state.orders.filter(function(o){return o.marketerId===u.id;});
-  var live=orders.filter(function(o){return o.status!=="ملغي";});
+  var stores=state.stores.filter(function(s){return s.partnerId===u.id;});
+  var storeIds=stores.map(function(s){return s.id;});
+  var orders=state.orders.filter(function(o){return storeIds.indexOf(o.storeId)!==-1 && o.marketerId===u.id;});
+  var live=orders.filter(function(o){return o.status==="تم التوصيل";});
   var earned=live.reduce(function(a,o){return a+orderMarketerEarning(o);},0);
   var paid=state.payouts.filter(function(p){return p.marketerId===u.id && p.status==="تم الدفع";}).reduce(function(a,p){return a+p.amount;},0);
   var pending=state.payouts.filter(function(p){return p.marketerId===u.id && p.status==="قيد المراجعة";}).reduce(function(a,p){return a+p.amount;},0);
   var due=Math.max(0, Math.round((earned-paid-pending)*100)/100);
-  var link=location.href.split("?")[0].split("#")[0]+"?ref="+(u.refCode||"");
-  return '<section><h2>📣 لوحة المسوّق — '+esc(u.name)+'</h2>'+profileBox(u)
-    + '<p class="sub">بتكسب ٢٠٪ من عمولة المنصة (٣ جنيه) عن كل أوردر ييجي بكود إحالتك = <b>٠٫٦٠ جنيه/أوردر</b>، والأوردر الملغي ما بيتحسبش.</p>'
+  var link=(serverUrl()||location.origin)+"/register?partner="+(u.refCode||"");
+  return '<section><h2>🤝 لوحة شريك التسويق — '+esc(u.name)+'</h2>'+profileBox(u)
+    + '<p class="sub">بتكسب ٢٠٪ من عمولة التاجر (٣ جنيهات) عن كل طلب ناجح للمتاجر اللي سجلت من رابطك = <b>٠٫٦٠ جنيه/طلب</b>.</p>'
     + '<div class="card"><h3>كود ورابط الإحالة بتاعك</h3>'
     + '<div class="row"><span class="price" dir="ltr">'+esc(u.refCode||"")+'</span>'
     + '<button class="btn btn-pink" onclick="copyText(\''+esc(u.refCode||"")+'\',\'اتنسخ كود الإحالة\')">نسخ الكود</button>'
     + '<button class="btn" onclick="copyText(\''+esc(link)+'\',\'اتنسخ رابط الإحالة\')">نسخ الرابط</button>'
-    + '<a class="btn btn-green" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent("تسوّق من متاجر مصر على منصة وسيط مصر، واستخدم كود الإحالة "+(u.refCode||"")+" عند الطلب: "+link)+'">شارك واتساب</a></div>'
+    + '<a class="btn btn-green" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent("افتح متجرك مجاناً على وسيط مصر من رابط شريك التسويق: "+link)+'">شارك واتساب</a></div>'
     + '<p style="word-break:break-all;color:var(--muted)" dir="ltr">'+esc(link)+'</p>'
-    + '<p class="sub">الزبون يكتب الكود في صفحة السلة، أو يفتح الرابط فيتعبّى الكود تلقائيًا في نفس المتصفح.</p></div>'
-    + '<div class="kpis" style="margin-top:16px">'+kpi(live.length.toLocaleString("ar-EG"),"أوردرات بإحالتي (غير ملغية)")
+    + '<p class="sub">الرابط يربط المتجر الجديد بحسابك تلقائياً عند تسجيل التاجر، وتستمر عمولتك طوال نشاط المتجر.</p></div>'
+    + '<div class="kpis" style="margin-top:16px">'+kpi(stores.length.toLocaleString("ar-EG"),"متاجر سجلت من رابطك")
+    + kpi(live.length.toLocaleString("ar-EG"),"طلبات ناجحة لمتاجري المحالة")
     + kpi(money(earned),"إجمالي أرباحي")+kpi(money(paid),"اتدفع لي")+kpi(money(pending),"طلبات سحب قيد المراجعة")
     + kpi(money(due),"متاح لطلب السحب")+'</div>'
     + '<button class="btn btn-pink" '+(due<=0?"disabled":"")+' onclick="requestPayout()">طلب سحب '+money(due)+'</button>'
-    + '<h2 style="margin-top:24px">أوردرات جات بإحالتي</h2>'+ordersTable(orders,false)+'</section>';
+    + '<h2 style="margin-top:24px">طلبات المتاجر التابعة لي</h2>'+ordersTable(orders,false)+'</section>';
 }
 function copyText(text,msg){
   if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){toast(msg);},function(){prompt("انسخ:",text);});
@@ -1134,13 +1081,13 @@ function requestPayout(){
 
 function dashOwner(u){
   var live=state.orders.filter(function(o){return o.status!=="ملغي";});
-  var commission=live.length*COMMISSION_PER_ORDER;
+  var commission=live.filter(function(o){return o.status==="تم التوصيل";}).length*COMMISSION_PER_ORDER;
   var marketerDue=live.reduce(function(a,o){return a+orderMarketerEarning(o);},0);
   var payoutsPending=state.payouts.filter(function(p){return p.status==="قيد المراجعة";});
   var couriers=state.users.filter(function(x){return x.role==="courier";});
   var dReqs=state.deliveryRequests;
   var dDone=dReqs.filter(function(r){return r.status==="تم التوصيل";});
-  var dAccepted=dReqs.filter(function(r){return r.courierId && r.status!=="ملغي";});
+  var dAccepted=dReqs.filter(function(r){return r.courierId && r.status==="تم التوصيل";});
   var dCommission=dAccepted.length*deliveryCommission();
   var courierDue=dDone.reduce(function(a,r){return a+Math.max(0,(r.price||0)-deliveryCommission());},0)
     - state.payouts.filter(function(p){return p.type==="courier"&&p.status==="تم الدفع";}).reduce(function(a,p){return a+p.amount;},0);
@@ -2717,7 +2664,7 @@ openPlatform=function(){ var l=serverUrl(); if(l)openExternal(l); else { toast("
 sharePlatform=function(kind){
   var base=serverUrl(), u=me();
   if(!base){ toast("اضبط عنوان الخادم الأول عشان رابط التسجيل يشتغل"); go("platform"); return; }
-  var link=base+"/register"+(u&&u.refCode?"?ref="+encodeURIComponent(u.refCode):"");
+  var link=base+"/register"+(u&&u.role==="marketer"&&u.refCode?"?partner="+encodeURIComponent(u.refCode):"");
   var t="وسيط مصر — سجّل من الرابط ده: متجر مجاني للتاجر، عمولة ٣ جنيه على الأوردر، ومناديب توصيل بعروض أسعار: "+link;
   if(kind==="whatsapp")openExternal("https://wa.me/?text="+encodeURIComponent(t));
   else if(kind==="facebook")openExternal("https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(link));
@@ -2788,13 +2735,14 @@ doRegister=function(ev){
   var pass=passEl?passEl.value:"";
   if(authMethod!=="phone"&&!pass){ toast("التسجيل أونلاين برقم التليفون وكلمة المرور — اختر «بالتليفون» واكتب كلمة مرور ٨ أحرف على الأقل"); return false; }
   if(pass.length<8){ toast("كلمة المرور أونلاين ٨ أحرف على الأقل"); return false; }
+  var partnerCode=""; try{partnerCode=sessionStorage.getItem("waseet_partner")||"";}catch(e){}
   var body={name:val("rgName"),role:role,phone:val("rgPhone"),email:val("rgEmail"),password:pass,
-    gov:val("rgGov"),storeName:val("rgStoreName"),storeCat:val("rgStoreCat"),
+    partnerCode:role==="trader"?partnerCode:"",gov:val("rgGov"),storeName:val("rgStoreName"),storeCat:val("rgStoreCat"),
     storeCity:val("rgStoreCity"),storeVodafone:val("rgStoreVodafone"),storeDesc:val("rgStoreDesc"),
     city:val("rgCity"),area:val("rgArea"),vehicle:val("rgVehicle"),avatar:imgVal("rgAvatar"),vehicleImg:imgVal("rgVehicleImg"),storeImg:imgVal("rgStoreImg")};
   api("/api/register",{method:"POST",body:body})
     .then(function(r){ if(r.token)setOnlineToken(r.token); return refreshState().then(function(){return r;}); })
-    .then(function(r){ toast(role==="marketer"&&r.me&&r.me.refCode?"حسابك جاهز! كود إحالتك: "+r.me.refCode:"أهلًا بيك في وسيط مصر يا "+body.name+" 🎉"); go("dash"); })
+    .then(function(r){ if(role==="trader"&&partnerCode){try{sessionStorage.removeItem("waseet_partner");}catch(e){}} toast("أهلًا بيك في وسيط مصر يا "+body.name+" 🎉"); go("dash"); })
     .catch(function(e){ toast(e.message); });
   return false;
 };
@@ -3090,6 +3038,73 @@ viewAuth=function(){
 
 bootstrap();
 
+/* ===== برنامج شركاء التسويق المستقل ===== */
+function viewPartnerSignup(){
+  return '<section style="max-width:620px;margin:auto"><div class="card"><h2>🤝 انضم كشريك تسويق</h2><p class="sub">حساب مستقل عن حسابات التاجر والمشتري والمندوب. شارك رابطك مع أصحاب المشاريع واكسب ٢٠٪ من عمولة وسيط مصر (٠٫٦٠ جنيه) عن كل طلب ناجح لمتجر سجل من خلالك.</p>'
+    + '<form onsubmit="return doPartnerRegister(event)"><div class="form">'
+    + '<div class="full"><label>الاسم بالكامل *</label><input id="prName" required></div>'
+    + '<div><label>البريد الإلكتروني *</label><input id="prEmail" type="email" required dir="ltr"></div>'
+    + '<div><label>رقم الموبايل</label><input id="prPhone" dir="ltr" placeholder="01xxxxxxxxx"></div>'
+    + '<div class="full"><label>كلمة المرور (٨ أحرف على الأقل) *</label><input id="prPass" type="password" minlength="8" required></div>'
+    + '<div class="full"><label>المحافظة</label><select id="prGov">'+govOptions("القاهرة")+'</select></div>'
+    + '</div><br><button class="btn btn-pink" style="width:100%">إنشاء حساب شريك التسويق</button></form>'
+    + '<p class="sub" style="margin-top:12px">عندك حساب بالفعل؟ <a href="#" onclick="event.preventDefault();go(\'auth\');authTab=\'login\';render()">سجّل الدخول</a></p></div></section>';
+}
+function doPartnerRegister(ev){
+  ev.preventDefault();
+  var body={name:document.getElementById("prName").value.trim(),email:document.getElementById("prEmail").value.trim(),phone:document.getElementById("prPhone").value.trim(),password:document.getElementById("prPass").value,gov:document.getElementById("prGov").value};
+  if(body.password.length<8){toast("كلمة المرور لازم تكون ٨ أحرف على الأقل");return false;}
+  if(body.phone&&!validWa(body.phone)){toast("رقم الموبايل غير صحيح");return false;}
+  if(serverUrl()){
+    api("/api/partner/register",{method:"POST",body:body}).then(function(r){if(r.token)setOnlineToken(r.token);return refreshState();})
+      .then(function(){toast("أهلاً بيك كشريك تسويق! حسابك جاهز 🤝");go("dash");}).catch(function(e){toast(e.message);});
+    return false;
+  }
+  if(state.users.some(function(x){return (x.email||"").toLowerCase()===body.email.toLowerCase();})){toast("الإيميل مسجل بالفعل");return false;}
+  var base=(body.name.replace(/[^A-Za-z]/g,"").slice(0,4)||"PART").toUpperCase();
+  var code=base+Math.floor(10+Math.random()*90);
+  while(state.users.some(function(x){return x.refCode===code;}))code=base+Math.floor(10+Math.random()*90);
+  var u={id:uid("partner"),name:body.name,email:body.email,pass:hashPw(body.password),role:"marketer",phone:body.phone,gov:body.gov,refCode:code,active:true,createdAt:Date.now()};
+  state.users.push(u);state.session=u.id;save();toast("حساب الشريك جاهز! كودك: "+code);go("dash");return false;
+}
+var _renderMainPartner=renderMain;
+renderMain=function(){ if(view==="partner"){var app=document.getElementById("app");app.innerHTML=viewPartnerSignup();return;} _renderMainPartner(); };
+try{if(new URLSearchParams(location.search).get("partner")){sessionStorage.setItem("waseet_partner",new URLSearchParams(location.search).get("partner").trim().toUpperCase());authTab="register";view="auth";}}catch(e){}
+
+
+
+/* ===== تنظيف نهائي: إلغاء واجهات الخدمات والتعليم ===== */
+viewHome=function(){
+ var prods=state.products.filter(function(p){var st=storeById(p.storeId);return p.active&&p.approved!==false&&st&&st.approved!==false;})
+  .slice().sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0);}).slice(0,8);
+ var featured=state.stores.filter(function(st){return st.approved!==false&&st.open!==false;}).slice(0,4);
+ var icons={"ملابس":"👕","ميكب":"💄","موبايلات":"📱","أكل وحلويات":"🍰","أثاث":"🛋️","إلكترونيات":"🎧","مستلزمات بيت":"🏠","بيت ومطبخ":"🍳","جمال وعناية":"✨","أطفال":"🧸","رياضة":"⚽","أخرى":"🛍️"};
+ var chips=CATS.map(function(c){return '<button class="chip" onclick="filters.cat=\''+c+'\';go(\'products\')">'+(icons[c]||'🛍️')+' '+c+'</button>';}).join('');
+ return '<section class="wm-hero"><div class="wm-price">متجرك الإلكتروني مجانًا • بدون اشتراك</div><h1>افتح متجرك مجاناً وبيع أونلاين</h1>'
+  +'<p>اعرض منتجاتك وصور شغلك الحقيقي، واستقبل طلبات العملاء من متجرك الخاص. عمولة وسيط مصر 3 جنيه بس على كل أوردر ناجح.</p>'
+  +'<button class="btn-main" onclick="authTab=\'register\';go(\'auth\')">سجل مجاناً ←</button></section>'
+  +'<form class="home-search" onsubmit="event.preventDefault();filters.q=document.getElementById(\'wmSearch\').value;go(\'products\')"><span class="hs-ic">🔍</span><input id="wmSearch" type="search" placeholder="ابحث عن منتج أو متجر..."><button type="submit" class="view-all">بحث</button></form>'
+  +'<div class="wm-role-grid"><div class="wm-role"><div class="wm-ico">🏪</div><h3>للتاجر</h3><p>متجر باسمك، منتجاتك وصور شغلك، ولوحة لمتابعة الطلبات والمبيعات.</p></div>'
+  +'<div class="wm-role"><div class="wm-ico">🛍️</div><h3>للمشتري</h3><p>تصفح المتاجر، أضف للسلة، واختر عرض التوصيل المناسب لك.</p></div>'
+  +'<div class="wm-role"><div class="wm-ico">🛵</div><h3>لمندوب التوصيل</h3><p>شاهد الطلبات القريبة، واعرض سعر التوصيل بنفسك.</p></div></div>'
+  +'<div class="cat-chips">'+chips+'</div>'
+  +'<section>'+secHead('متاجر على وسيط مصر',"go('stores')")+(featured.length?'<div class="grid">'+featured.map(storeCard).join('')+'</div>':'<div class="empty">لسه مفيش متاجر منشورة. افتح متجرك مجانًا وابدأ البيع.</div>')+'</section>'
+  +'<section>'+secHead('أحدث المنتجات',"go('products')")+(prods.length?'<div class="prod-grid">'+prods.map(homeProductCard).join('')+'</div>':'<div class="empty">لا توجد منتجات منشورة حاليًا.</div>')+'</section>'
+  +'<section><div class="card"><h2>ابدأ مع وسيط مصر</h2><p class="sub">التسجيل مجاني للتاجر. عمولة 3 جنيه على الأوردر الناجح فقط، وعمولة 5 جنيه من سعر التوصيل على الأوردر المكتمل.</p>'
+  +'<button class="btn btn-pink" onclick="authTab=\'register\';go(\'auth\')">إنشاء حساب مجاني</button> <button class="btn" onclick="go(\'couriers\')">استكشف المناديب</button></div></section>';
+};
+serviceRequestsBox=function(){return '';};
+dashProvider=function(){return '<section><div class="empty">تم إيقاف قسم الخدمات والتعليم. استخدم حساب تاجر أو مشتري أو مندوب توصيل.</div></section>';};
+var _dashWithoutLegacySections=viewDash;
+viewDash=function(){var u=me();if(u&&u.role==='provider')return dashProvider(u);return _dashWithoutLegacySections();};
+var _renderMainWithoutLegacy=renderMain;
+renderMain=function(){if(view==='services'||view==='learn')view='home';_renderMainWithoutLegacy();};
+var _goWithoutLegacy=go;
+go=function(v,storeId){if(v==='services'||v==='learn')v='home';_goWithoutLegacy(v,storeId);};
+render();
+
 </script>
+</body>
+
 </body>
 </html>
