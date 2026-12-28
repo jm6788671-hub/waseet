@@ -6,7 +6,7 @@
 <title>وسيط مصر — متاجر ومنتجات من كل المحافظات</title>
 <meta name="description" content="منصة وسيط مصر: متاجر مصرية، منتجات، سلة وطلبات، دفع عند الاستلام أو فودافون كاش أو إنستاباي أو واتساب.">
 <style>
-:root{--pink:#e91e63;--pink2:#ff5c93;--dark:#7a1038;--bg:#fff5f8;--card:#fff;--ink:#33101f;--muted:#8a5a6d;--line:#ffd3e2;--ok:#0a7d4f;--warn:#b45309;--radius:18px}
+:root{--pink:#0B3D2E;--pink2:#0E5A43;--dark:#082D22;--bg:#F8F6F0;--card:#fff;--ink:#1A1A1A;--muted:#6F756F;--line:#E8DFC5;--ok:#0a7d4f;--warn:#a66b00;--gold:#C9A227;--gold2:#E8C84A;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#ffe3ee,#fff5f8 320px);color:var(--ink)}
 a{color:var(--pink);text-decoration:none}button,input,select,textarea{font:inherit}
@@ -215,185 +215,59 @@ footer{margin-bottom:0}
 @media(max-width:640px){.wm-role-grid{grid-template-columns:1fr}.wm-hero{border-radius:20px;margin:14px 0 20px}.wm-hero:after{inset-inline-end:-5%;top:24%}}
 
 
-/* Waseet Masr — premium marketplace refresh */
-:root{--wm-purple:#2E2A7A;--wm-yellow:#FFD814;--wm-bg:#F5F5F5;--wm-text:#171717;--wm-muted:#6b7280;--wm-border:#e8e8ed;--pink:var(--wm-purple);--pink2:var(--wm-purple);--dark:var(--wm-purple);--ink:var(--wm-text);--muted:var(--wm-muted);--line:var(--wm-border)}
-html{scroll-padding-top:130px}
-body{background:var(--wm-bg);color:var(--wm-text);padding-bottom:78px}
-.wrap{max-width:1240px;padding:0 18px}
-.wm-topbar{height:34px;background:#fff2a8;color:#27231a;text-align:center;padding:7px 12px;font-size:12px;font-weight:800}
-.wm-topbar span{padding:0 7px;color:#927b21}
-header{position:sticky;top:0;background:#fff;border:0;border-bottom:1px solid #eee;box-shadow:0 3px 12px rgba(0,0,0,.045);z-index:150}
-.hbar{min-height:76px;display:flex;align-items:center;gap:22px;flex-wrap:nowrap;padding:12px 0}
-.logo{flex:0 0 auto;margin:0;cursor:pointer}
-.wm-logo-text{font-size:27px;font-weight:950;white-space:nowrap;color:var(--wm-purple)}
-.wm-logo-text b{color:#e5a900}
-.wm-header-search{display:flex;flex:1;min-width:100px;max-width:760px;height:48px;border:2px solid #e4e4e9;border-radius:12px;overflow:hidden;background:#fff;margin:auto}
-.wm-header-search:focus-within{border-color:var(--wm-purple);box-shadow:0 0 0 3px rgba(46,42,122,.08)}
-.wm-header-search input{border:0!important;outline:0!important;border-radius:0!important;background:#fff!important;padding:0 16px!important;min-width:0}
-.wm-header-search button{flex:0 0 86px;border:0;background:var(--wm-yellow);color:#171717;font-weight:900;cursor:pointer}
-#mainNav{display:flex;align-items:center;gap:10px;flex:0 0 auto;margin:0}
-#mainNav button{position:relative;border:0;background:#fff;color:#292929;border-radius:12px;padding:9px 10px;font-size:22px!important;cursor:pointer}
-#mainNav button:hover{background:#f4f3fb;color:var(--wm-purple)}
-.cart-badge{background:#e4ad00;color:#171717}
-.wm-categories{display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;background:#fff;border-bottom:1px solid #eee;padding:9px max(18px,calc((100% - 1204px)/2));scrollbar-width:none}
-.wm-categories::-webkit-scrollbar{display:none}
-.wm-categories button{border:0;background:transparent;border-radius:999px;padding:9px 16px;color:#333;font-weight:750;cursor:pointer}
-.wm-categories button:hover,.wm-categories button.on{background:#f0effa;color:var(--wm-purple)}
-main.wrap{padding-top:8px}
-.wm-hero{display:flex;align-items:center;min-height:300px;margin:22px 0 20px;padding:clamp(22px,4vw,48px);border:0;border-radius:20px;background:linear-gradient(110deg,#252166 0%,#2E2A7A 65%,#403b98 100%);box-shadow:0 12px 28px rgba(46,42,122,.16);color:#fff;position:relative}
-.wm-hero:after{content:none}
-.wm-copy{position:relative;z-index:2;flex:1;max-width:690px}
-.wm-hero .wm-price{display:inline-flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;margin-bottom:13px}
-.wm-hero h1{color:#fff;font-size:clamp(30px,4.2vw,48px);line-height:1.4;margin:0 0 10px}
-.wm-hero p{color:#eeeefe;font-size:16px;line-height:1.9;max-width:600px;margin:0 0 20px}
-.wm-hero .btn-main{background:var(--wm-yellow);color:#171717;border:0;border-radius:10px;padding:14px 26px;box-shadow:0 5px 14px rgba(0,0,0,.15)}
-.wm-visual{position:relative;flex:0 0 34%;min-height:220px;display:flex;align-items:center;justify-content:center}
-.wm-store{font-size:clamp(100px,15vw,170px);filter:drop-shadow(0 12px 12px rgba(0,0,0,.18));line-height:1}
-.wm-float{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:#252166;border-radius:12px;padding:10px 13px;box-shadow:0 8px 20px rgba(0,0,0,.2);font-size:20px}
-.wm-float b{font-size:12px}
-.wm-float-a{top:12px;right:4%}.wm-float-b{bottom:12px;left:4%}
-.wm-role-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 28px}
-.wm-role{border:1px solid var(--wm-border);border-radius:16px;box-shadow:0 3px 12px rgba(0,0,0,.035);padding:18px}
-.wm-role h3{color:var(--wm-purple)}
-.wm-role-link{margin-top:12px;background:#f1f0fa;color:var(--wm-purple);border:0;border-radius:9px;padding:9px 14px;font-weight:850;cursor:pointer}
-section{padding:20px 0 8px}
-h2,.sec-head h2{color:#202020;font-size:22px}
-.sec-head{margin-bottom:14px}
-.sec-head h2:after{background:var(--wm-yellow);height:4px}
-.view-all{color:var(--wm-purple)}
-.prod-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(min-width:700px){.prod-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.pcard{border:1px solid #e9e9ed;border-radius:14px;box-shadow:0 2px 9px rgba(0,0,0,.045);background:#fff;transition:box-shadow .15s,transform .15s}
-.pcard:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(0,0,0,.09)}
-.pcard .p-img{height:auto;aspect-ratio:1.15/1;background:#fafafa}
-.pcard .p-body{padding:12px 13px 14px;gap:5px}
-.pcard h3{font-size:15px;min-height:44px;line-height:1.5;color:#222}
-.pcard .p-price{color:#161616;font-size:20px;margin-top:4px}
-.pcard .p-price .old{color:#999}
-.pcard .p-stars{color:#f0b400;font-size:15px;letter-spacing:1px}
-.pcard .p-stars small{color:#888;font-size:10px;letter-spacing:0}
-.pcard .add-btn{background:var(--wm-yellow);color:#161616;border-radius:9px;padding:11px;font-weight:900}
-.pcard .add-btn:hover{filter:brightness(.97)}
-.pcard .add-btn[disabled]{background:#ddd;color:#777}
-.badge{background:#f1f0fa;color:var(--wm-purple)}
-.btn-pink,.btn-main{background:var(--wm-purple);color:#fff}
-.btn-pink{box-shadow:0 5px 14px rgba(46,42,122,.18)}
-.btn-gold{background:var(--wm-yellow);color:#171717}
-.price,.stat b,.kpi b{color:var(--wm-purple)}
-.card{border-color:#e9e9ed;box-shadow:0 2px 9px rgba(0,0,0,.04);border-radius:14px}
-#bottomNav{background:#fff;border-top:1px solid #e9e9ed;box-shadow:0 -3px 14px rgba(0,0,0,.06)}
-#bottomNav button{color:#707070}
-#bottomNav button.on{color:var(--wm-purple)}
-#toast{background:#252166;bottom:92px}
-footer{background:#fff;color:#666;border-top:1px solid #e9e9ed;margin-top:32px}
-footer .foot-logo-img{display:none}
-.wm-trust{background:#fff;border:1px solid #e9e9ed;border-radius:16px;padding:22px;line-height:1.9}
-.wm-trust p{color:#666}
-@media(max-width:700px){
- .wrap{padding:0 12px}
- .hbar{min-height:66px;gap:8px;padding:8px 0;flex-wrap:wrap}
- .logo{order:1}.wm-logo-text{font-size:22px}
- .wm-header-search{order:3;flex:1 0 100%;max-width:none;height:43px;margin:0}
- #mainNav{order:2;margin-inline-start:auto;gap:3px}
- #mainNav button{font-size:20px!important;padding:7px}
- .wm-categories{padding:7px 10px}
- .wm-categories button{padding:8px 12px;font-size:13px}
- main.wrap{padding-top:4px}
- .wm-hero{min-height:0;margin:14px 0 16px;padding:22px 18px;gap:4px}
- .wm-copy{max-width:68%}
- .wm-hero h1{font-size:clamp(24px,6vw,34px)}
- .wm-hero p{font-size:13px;line-height:1.8}
- .wm-hero .wm-price{font-size:11px;padding:6px 9px}
- .wm-hero .btn-main{padding:11px 14px;font-size:13px}
- .wm-visual{flex:0 0 30%;min-height:155px}
- .wm-store{font-size:75px}
- .wm-float{font-size:15px;padding:7px 8px;gap:4px}
- .wm-float b{font-size:9px}
- .wm-role-grid{grid-template-columns:1fr;gap:9px;margin:14px 0 20px}
- .wm-role{padding:13px;display:grid;grid-template-columns:40px 1fr;column-gap:8px}
- .wm-role .wm-ico{grid-row:span 2;margin:0;font-size:25px}
- .wm-role h3{margin:0;font-size:15px}
- .wm-role p{font-size:12px}
- .wm-role-link{grid-column:2;justify-self:start;margin-top:6px}
- .prod-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .pcard .p-img{aspect-ratio:1/1}
- .pcard .p-body{padding:9px}
- .pcard h3{font-size:13px;min-height:40px}
- .pcard .p-price{font-size:17px}
- .pcard .add-btn{font-size:12px;padding:9px}
- section{padding:14px 0 5px}
+/* Waseet Masr premium green / white / gold theme */
+body{background:linear-gradient(180deg,#f3f5ef 0,#f8f6f0 360px);color:var(--ink)}
+a{color:var(--pink)}
+header{background:rgba(255,255,255,.97);border-bottom:2px solid var(--gold);box-shadow:0 5px 22px rgba(11,61,46,.07)}
+.logo{color:var(--dark)}
+.logo span{color:var(--gold)}
+nav button,.btn{border-color:#e5ddc5;color:var(--dark);transition:all .2s ease}
+nav button:hover,.btn:hover{border-color:var(--gold);color:var(--dark);background:#fbf8ee}
+nav button.on,.tabs button.on{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn-pink{background:linear-gradient(135deg,#C9A227,#E8C84A);color:#17251d;border:0;box-shadow:0 6px 18px rgba(201,162,39,.25)}
+.btn-pink:hover{color:#17251d;filter:brightness(1.04)}
+.btn-green{background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff}
+.hero{padding:38px 0 14px}
+.hero h1{color:var(--dark)}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#66736b}
+.searchbar{border-color:#d9c98e;box-shadow:0 10px 30px rgba(11,61,46,.09)}
+.searchbar input,.searchbar select{background:#fbfaf5}
+input,select,textarea{border-color:#e5ddc5;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(201,162,39,.28);border-color:var(--gold)}
+.stat,.card,.kpi{border-color:#eee7d6;box-shadow:0 5px 18px rgba(11,61,46,.055)}
+.stat b,.price,.kpi b{color:var(--pink)}
+h2,.tabs button{color:var(--dark)}
+.emoji{background:#edf4ef}
+.badge{background:#edf3ee;color:var(--dark)}
+.badge.ok{background:#dff5ea;color:var(--ok)}
+th,td{border-bottom-color:#eee7d6}
+th{background:#f1f5f0;color:var(--dark)}
+.tabs button{border-color:#e5ddc5}
+.qty button{border-color:#e5ddc5;color:var(--pink)}
+.payopt{border-color:#e5ddc5}
+#toast{background:var(--dark)}
+footer{border-top:2px solid var(--gold);background:#fff}
+.note.pink{background:#f1f5f0;border-color:#dce8df}
+.card,.stat,.kpi,.empty,.cartline,.payopt{transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease}
+.card:hover{border-color:#d8c47c;box-shadow:0 10px 25px rgba(11,61,46,.09);transform:translateY(-2px)}
+@media(max-width:640px){
+  header{position:sticky}
+  .hbar{gap:10px}
+  nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+  nav button{white-space:nowrap}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:11px}
+  .card{padding:13px}
+  .hero{padding-top:28px}
 }
-@media(max-width:380px){.wm-hero{padding:17px 12px}.wm-copy{max-width:70%}.wm-store{font-size:60px}.wm-float-b{left:-3%}}
-
-/* Waseet Masr premium green / white / gold refresh */
-:root{--wm-purple:#0B5C3F;--wm-yellow:#C9A24B;--wm-bg:#f7faf8;--wm-text:#17352a;--wm-border:#e4e9e5;--wm-muted:#64746b}
-body{background:linear-gradient(180deg,#f1f7f3 0,#fff 420px);color:#17352a}
-.wm-topbar{background:#0B5C3F;color:#fff;font-size:12px;letter-spacing:.1px}
-.wm-topbar span{color:#e8c978}
-header{background:rgba(255,255,255,.97);border-bottom:1px solid #e7eee9;box-shadow:0 5px 20px rgba(14,65,43,.07)}
-.wm-logo-text{color:#0B5C3F!important;text-shadow:none}
-.wm-logo-text b{color:#C9A24B!important}
-.wm-header-search{border:1.5px solid #dce8df;border-radius:14px;box-shadow:0 3px 12px rgba(11,92,63,.05)}
-.wm-header-search:focus-within{border-color:#0B5C3F;box-shadow:0 0 0 3px rgba(11,92,63,.09)}
-.wm-header-search button{background:linear-gradient(135deg,#0B5C3F,#147a55);color:#fff}
-#mainNav button{border-radius:11px;color:#315443}
-#mainNav button:hover,#mainNav button.on{background:#eaf4ed;color:#0B5C3F}
-.wm-categories{border-bottom:1px solid #e9eee9;box-shadow:0 3px 10px rgba(0,0,0,.025)}
-.wm-categories button:hover,.wm-categories button.on{background:#eaf4ed;color:#0B5C3F}
-.wm-hero{background:linear-gradient(115deg,#06452f 0%,#0B5C3F 58%,#16845a 100%);box-shadow:0 16px 34px rgba(11,92,63,.18);border-radius:24px}
-.wm-hero:after{content:'🛍️';display:block;position:absolute;inset-inline-end:4%;top:12%;font-size:clamp(90px,14vw,160px);opacity:.13;transform:rotate(-12deg);pointer-events:none}
-.wm-hero h1{color:#fff}.wm-hero p{color:#e8f3ec}
-.wm-hero .wm-price{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.25);color:#fff}
-.wm-hero .btn-main,.pcard .add-btn{background:linear-gradient(135deg,#d7b45e,#f0d78e);color:#17352a;border:0}
-.wm-hero .btn-main{border-radius:12px;font-weight:900}
-.wm-float{color:#0B5C3F;border:1px solid #edf1ed}
-.wm-role{border-color:#e4ece6;background:#fff;box-shadow:0 6px 18px rgba(11,92,63,.055)}
-.wm-role h3{color:#0B5C3F}.wm-role-link{background:#eaf4ed;color:#0B5C3F}
-section{padding:22px 0 10px}
-h2,.sec-head h2{color:#17352a}
-.sec-head h2:after{background:#C9A24B}
-.view-all{color:#0B5C3F}
-.pcard{border:1px solid #e7ece8;border-radius:17px;box-shadow:0 4px 15px rgba(16,58,38,.055);overflow:hidden}
-.pcard:hover{box-shadow:0 13px 28px rgba(16,58,38,.12)}
-.pcard .p-img{background:#f7faf8}
-.pcard .p-price,.price,.stat b,.kpi b{color:#0B5C3F}
-.pcard .p-stars{color:#C9A24B}
-.pcard .add-btn{border-radius:11px}
-.badge{background:#eef6f0;color:#0B5C3F}
-.btn-pink,.btn-main{background:#0B5C3F;color:#fff}
-.btn-pink{box-shadow:0 5px 14px rgba(11,92,63,.18)}
-.btn-gold{background:linear-gradient(135deg,#C9A24B,#e8cc7d);color:#17352a}
-.card,.wm-trust{border-color:#e5ece7;box-shadow:0 5px 18px rgba(11,92,63,.045);border-radius:17px}
-#bottomNav{border-top:1px solid #e5ece7}
-#bottomNav button.on{color:#0B5C3F}
-#toast{background:#06452f}
-footer{background:#06452f;color:#e8f3ec;border-top:4px solid #C9A24B}
-footer b,footer .foot-logo span{color:#e8cc7d}
-#complaintWa{background:#16845a!important;box-shadow:0 6px 18px rgba(11,92,63,.25)}
-input:focus,select:focus,textarea:focus{outline:2px solid #b8d9c4;border-color:#0B5C3F}
-@media(max-width:700px){.wm-hero{border-radius:19px}.wm-hero:after{font-size:85px;inset-inline-end:-2%;top:24%}.wm-header-search button{flex-basis:70px}}
 
 </style>
 </head>
 <body>
-<div class="wm-topbar">وسيط مصر <span>•</span> متاجر مصرية موثوقة <span>•</span> تسوق بأمان وسهولة</div>
 <header><div class="wrap hbar">
-  <div class="logo" onclick="go('home')" title="الصفحة الرئيسية"><span class="wm-logo-text">وسيط <b>مصر</b></span></div>
-  <form class="wm-header-search" onsubmit="event.preventDefault();filters.q=document.getElementById('wmHeaderSearch').value;go('products')">
-    <input id="wmHeaderSearch" type="search" placeholder="دور على أي منتج..." aria-label="ابحث عن منتج">
-    <button type="submit">بحث</button>
-  </form>
+  <div class="logo" onclick="go('home')" title="الصفحة الرئيسية"><img class="logo-img" src="logo.jpg" alt="وسيط مصر"></div>
   <nav id="mainNav"></nav>
 </div></header>
-<nav class="wm-categories" aria-label="أقسام المنتجات">
-  <button class="on" onclick="filters.cat='';go('products')">الكل</button>
-  <button onclick="filters.cat='موبايلات';go('products')">موبايلات</button>
-  <button onclick="filters.cat='ملابس';go('products')">ملابس</button>
-  <button onclick="filters.cat='مستلزمات بيت';go('products')">البيت</button>
-  <button onclick="filters.cat='ميكب';go('products')">تجميل</button>
-  <button onclick="filters.cat='إلكترونيات';go('products')">إلكترونيات</button>
-  <button onclick="filters.cat='إلكترونيات';go('products')">أجهزة ذكية</button>
-</nav>
 <main class="wrap" id="app"></main>
 <footer><div class="wrap">
   <img class="foot-logo-img" src="logo.jpg" alt="وسيط مصر">وسيط مصر — متجرك الإلكتروني المجاني في مصر<br><b>منصة وسيط مصر</b> — التسجيل مجاني للتاجر، وعمولة المنصة ٣ جنيه فقط على كل أوردر ناجح، وعمولة التوصيل ٥ جنيه من سعر المندوب.
@@ -2687,7 +2561,6 @@ function homeProductCard(p){
   +'<button class="heart'+(favs[p.id]?" fav":"")+'" onclick="toggleFav(\''+p.id+'\',this)" title="المفضلة">'+(favs[p.id]?"♥":"♡")+'</button></div>'
   +'<div class="p-body"><h3>'+esc(p.name)+'</h3>'
   +'<div class="p-loc">📍 '+esc(s?(s.city||s.gov):"مصر")+(s?' • '+esc(s.name):"")+'</div>'
-  +'<div class="p-stars" aria-label="تقييم المنتج">★★★★★ <small>تقييم العملاء</small></div>'
   +'<div class="p-price">'+money(p.price).replace(" جنيه"," ج.م")+(p.oldPrice>p.price?'<span class="old">'+money(p.oldPrice).replace(" جنيه","")+'</span>':"")+'</div>'
   +'<button class="add-btn" '+(out?"disabled":"")+' onclick="addToCart(\''+p.id+'\')">'+(out?"غير متوفر":"أضف للسلة 🛒")+'</button>'
   +'</div></div>';
@@ -3159,25 +3032,29 @@ viewHome=function(){
  var prods=state.products.filter(function(p){var s=storeById(p.storeId);return p.active&&p.approved!==false&&s&&s.approved!==false;})
    .slice().sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0);}).slice(0,8);
  var featured=state.stores.filter(function(s){return s.approved!==false&&s.open!==false;}).slice(0,4);
- return '<section class="wm-hero"><div class="wm-copy"><div class="wm-price">شحن سريع • الدفع عند الاستلام • إرجاع مجاني</div>'
-  +'<h1>افتح متجرك مجاناً<br>وبيع أونلاين</h1>'
-  +'<p>ابدأ تجارتك من بيتك، واعرض منتجاتك واستقبل طلباتك بسهولة. عمولة 3 جنيه بس على كل أوردر ناجح.</p>'
-  +'<button class="btn-main" onclick="authTab=\'register\';go(\'auth\')">سجل مجاناً كتاجر ←</button></div>'
-  +'<div class="wm-visual" aria-hidden="true"><div class="wm-store">🏬</div><div class="wm-float wm-float-a">🛍️<b>متجرك أونلاين</b></div><div class="wm-float wm-float-b">📦<b>طلباتك بسهولة</b></div></div></section>'
-  +'<div class="wm-role-grid"><div class="wm-role"><div class="wm-ico">🏪</div><h3>للتاجر</h3><p>متجر باسمك، ومنتجاتك، ولوحة لمتابعة الطلبات والمبيعات.</p><button class="wm-role-link" onclick="authTab=\'register\';go(\'auth\')">ابدأ البيع</button></div>'
-  +'<div class="wm-role"><div class="wm-ico">🛍️</div><h3>للمشتري</h3><p>تصفح المنتجات والمتاجر وأضف مشترياتك إلى السلة.</p><button class="wm-role-link" onclick="go(\'products\')">تسوّق الآن</button></div>'
-  +'<div class="wm-role"><div class="wm-ico">🛵</div><h3>لمندوب التوصيل</h3><p>اعرض سعر التوصيل واستقبل فرص التوصيل المتاحة.</p><button class="wm-role-link" onclick="go(\'couriers\')">اعرف المزيد</button></div></div>'
-  +'<section>'+secHead("أحدث المنتجات","go(\'products\')")+(prods.length?'<div class="prod-grid">'+prods.map(homeProductCard).join("")+'</div>':'<div class="empty">لا توجد منتجات منشورة حاليًا.</div>')+'</section>'
-  +(featured.length?'<section>'+secHead("متاجر مميزة","go(\'stores\')")+'<div class="grid">'+featured.map(storeCard).join('')+'</div></section>':'')
-  +'<section><div class="wm-trust"><h2>تسوّق وبيع بثقة مع وسيط مصر</h2><p>التسجيل مجاني للتاجر، وعمولة 3 جنيه على الأوردر الناجح، ورسوم المنصة 5 جنيهات من خدمة التوصيل.</p>'
-  +'<button class="btn btn-pink" onclick="authTab=\'register\';go(\'auth\')">إنشاء حساب مجاني</button></div></section>';
+ var icons={"ملابس":"👕","ميكب":"💄","موبايلات":"📱","أكل وحلويات":"🍰","أثاث":"🛋️","إلكترونيات":"🎧","مستلزمات بيت":"🏠","بيت ومطبخ":"🍳","جمال وعناية":"✨","أطفال":"🧸","رياضة":"⚽","أخرى":"🛍️"};
+ var chips=CATS.map(function(c){return '<button class="chip" onclick="filters.cat=\''+c+'\';go(\'products\')">'+(icons[c]||'🛍️')+' '+c+'</button>';}).join('');
+ var u=me();
+ return '<section class="wm-hero"><div class="wm-price">متجرك الإلكتروني مجانًا • بدون اشتراك</div>'
+  +'<h1>افتح متجرك مجاناً وبيع أونلاين</h1>'
+  +'<p>اعرض منتجاتك وصور شغلك الحقيقي، واستقبل طلبات العملاء من متجرك الخاص. عمولة وسيط مصر 3 جنيه بس على كل أوردر ناجح.</p>'
+  +'<button class="btn-main" onclick="authTab=\'register\';go(\'auth\')">سجل مجاناً ←</button></section>'
+  +'<form class="home-search" onsubmit="event.preventDefault();filters.q=document.getElementById(\'wmSearch\').value;go(\'products\')"><span class="hs-ic">🔍</span><input id="wmSearch" type="search" placeholder="ابحث عن منتج أو متجر..."><button type="submit" class="view-all">بحث</button></form>'
+  +'<div class="wm-role-grid"><div class="wm-role"><div class="wm-ico">🏪</div><h3>للتاجر</h3><p>متجر باسمك، منتجاتك وصور شغلك، ولوحة لمتابعة الطلبات والمبيعات.</p></div>'
+  +'<div class="wm-role"><div class="wm-ico">🛍️</div><h3>للمشتري</h3><p>تصفح المتاجر، أضف للسلة، واختر عرض التوصيل المناسب لك.</p></div>'
+  +'<div class="wm-role"><div class="wm-ico">🛵</div><h3>لمندوب التوصيل</h3><p>شاهد الطلبات القريبة، واعرض سعر التوصيل بنفسك.</p></div></div>'
+  +'<div class="cat-chips">'+chips+'</div>'
+  +'<section>'+secHead('متاجر على وسيط مصر',"go('stores')")+(featured.length?'<div class="grid">'+featured.map(storeCard).join('')+'</div>':'<div class="empty">لسه مفيش متاجر منشورة. افتح متجرك مجانًا وابدأ البيع.</div>')+'</section>'
+  +'<section>'+secHead('أحدث المنتجات',"go('products')")+(prods.length?'<div class="prod-grid">'+prods.map(homeProductCard).join('')+'</div>':'<div class="empty">لا توجد منتجات منشورة حاليًا.</div>')+'</section>'
+  +'<section><div class="card"><h2>ابدأ مع وسيط مصر</h2><p class="sub">التسجيل مجاني للتاجر. عمولة 3 جنيه على الأوردر الناجح فقط، وعمولة 5 جنيه من سعر التوصيل على الأوردر المكتمل.</p>'
+  +'<button class="btn btn-pink" onclick="authTab=\'register\';go(\'auth\')">إنشاء حساب مجاني</button> <button class="btn" onclick="go(\'couriers\')">استكشف المناديب</button></div></section>';
 };
 renderNav=function(){
  var u=me(),n=cartCount();
  var nav=document.getElementById('mainNav');
- nav.innerHTML='<button onclick="go(\'cart\')" title="السلة" aria-label="السلة">🛒'+(n?'<span class="cart-badge">'+n.toLocaleString('ar-EG')+'</span>':'')+'</button>'
-  +'<button onclick="toast(\'لا توجد إشعارات جديدة\')" title="التنبيهات" aria-label="التنبيهات">🔔</button>'
-  +'<button onclick="go(\''+(u?'dash':'auth')+'\')" title="حسابي" aria-label="حسابي">👤</button>';
+ nav.innerHTML='<button onclick="openMenu()" title="القائمة" aria-label="القائمة">☰</button>'
+  +'<button onclick="go(\''+(u?'dash':'auth')+'\')" title="الإشعارات وحسابي" aria-label="الإشعارات">🔔</button>'
+  +'<button onclick="go(\'cart\')" title="السلة" aria-label="السلة">🛒'+(n?'<span class="cart-badge">'+n.toLocaleString('ar-EG')+'</span>':'')+'</button>';
  var tabs=[['home','🏠','الرئيسية'],['products','🛍️','المنتجات'],['account','👤','حسابي']];
  var bn=document.getElementById('bottomNav');
  if(!bn){bn=document.createElement('nav');bn.id='bottomNav';document.body.appendChild(bn);}
